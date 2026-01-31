@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Rust Project",
+			"type": "shell",
+			"command": "cargo run",
+			"args": [],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
